@@ -99,12 +99,12 @@
   /* ------------------------------------------------------------ etiquetas */
 
   // Colores con contraste ≥ 4.5:1 sobre blanco (texto blanco encima).
-  var PALETA = ['#223d71', '#5b3b8c', '#0f5e6e', '#1e6b3f', '#9a4a00', '#a3245e', '#7a2e2e', '#4a5263'];
+  var PALETA = ['#122562', '#5b3b8c', '#0f5e6e', '#1e6b3f', '#9a4a00', '#a3245e', '#7a2e2e', '#4a5263'];
   var COLORES_FIJOS = {
     destacado: '#c41230',
     torneo: '#5b3b8c', torneos: '#5b3b8c',
     formacion: '#0f5e6e', taller: '#0f5e6e', curso: '#0f5e6e', charla: '#0f5e6e',
-    institucional: '#223d71', pleno: '#223d71', consejo: '#223d71',
+    institucional: '#122562', pleno: '#122562', consejo: '#122562',
     ocio: '#9a4a00', fiesta: '#9a4a00',
     deporte: '#1e6b3f', deportes: '#1e6b3f',
     cultura: '#a3245e', cine: '#a3245e',
@@ -431,7 +431,7 @@
   /* ------------------------------------------------------------------ CSS */
 
   var CSS = [
-    ':host { --azul: #223d71; --azul-claro: #e9edf7; --texto: #1d2230; --suave: #5b6274; --borde: #d5dae5;',
+    ':host { --azul: #122562; --azul-claro: #e9edf7; --texto: #1d2230; --suave: #5b6274; --borde: #d5dae5;',
     '  --fondo: #f6f7fb; --tarjeta: #fff; --rojo: #c41230; --radio: 12px;',
     '  display: block; color: var(--texto); font-size: 16px; line-height: 1.5; container-type: inline-size; }',
     '*, *::before, *::after { box-sizing: border-box; }',
@@ -465,7 +465,7 @@
     /* tarjetas */
     '.rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 20px; }',
     '.tarjeta { position: relative; display: flex; flex-direction: column; background: var(--tarjeta); border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden; transition: box-shadow .18s, transform .18s; }',
-    '.tarjeta:hover { box-shadow: 0 6px 20px rgba(34,61,113,.13); transform: translateY(-2px); }',
+    '.tarjeta:hover { box-shadow: 0 6px 20px rgba(18, 37, 98,.13); transform: translateY(-2px); }',
     '@media (prefers-reduced-motion: reduce) { .tarjeta, .tarjeta:hover { transition: none; transform: none; } }',
     '@container (min-width: 620px) { .tarjeta.destacado { grid-column: span 2; } .tarjeta.destacado .portada { aspect-ratio: 2.4 / 1; } .tarjeta.destacado h3 { font-size: 1.45em; } }',
     '.portada { position: relative; aspect-ratio: 16 / 9; background: var(--c); overflow: hidden; }',
@@ -674,7 +674,7 @@
       }
     }
 
-    function colorDe(e) { return e.etiquetas.length ? colorEtiqueta(e.etiquetas[0]) : '#223d71'; }
+    function colorDe(e) { return e.etiquetas.length ? colorEtiqueta(e.etiquetas[0]) : '#122562'; }
 
     function tarjeta(e) {
       var c = colorDe(e);
