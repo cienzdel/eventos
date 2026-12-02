@@ -1,8 +1,7 @@
 # Eventos del Consejo de Estudiantes de Ciencias
 
 Script que convierte la página [cienzdel.unizar.es/eventos](https://cienzdel.unizar.es/eventos) en un tablón de
-eventos con tarjetas, calendario mensual y una ventana de «Más información» para cada evento. **Estado: prototipo con
-eventos ficticios.**
+eventos con tarjetas, calendario mensual y una ventana de «Más información» para cada evento. **Estado: en uso (enlazada en el menú principal desde el 02/12/2026).**
 
 Los eventos se escriben en Drupal como contenido normal de la página, así que cualquiera con cuenta de editor en la web
 puede añadirlos sin tocar código ni GitHub. La guía para editores está en [`guia/guia_eventos.pdf`](guia/guia_eventos.pdf).
